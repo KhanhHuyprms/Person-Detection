@@ -1,0 +1,33 @@
+# Python packages for main_dual_stream_webcam.py.
+# Python 3.11 is recommended for the AI stack. The created Windows venv uses
+# the only Python currently installed on this machine, Python 3.14.5.
+#
+# Native dependency note:
+# - The project imports utils.NOE_Engine -> libnoe for CIX/NPU models.
+#   libnoe is not a normal PyPI package; install the CIX/NOE SDK separately
+#   or switch core/attributes/models_handler.py to the non-CIX model modules.
+
+numpy
+opencv-python
+ultralytics
+lap>=0.5.12
+torch
+torchvision
+torchreid
+gdown
+tensorboard
+faiss-cpu
+scikit-image
+scikit-learn
+psutil
+requests
+pillow
+pyzmq
+mediapipe
+onnx
+onnxruntime
+paho-mqtt
+
+# Optional: only needed for dlib-based face alignment. The webcam entrypoint
+# now falls back to raw MediaPipe face crops when dlib is unavailable.
+# dlib
